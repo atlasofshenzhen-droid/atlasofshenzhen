@@ -1,0 +1,18 @@
+# 进入你的项目文件夹
+cd c:/Users/WeiPoint/WorkBuddy/20260318031125
+
+# 初始化 git
+git init
+
+# 添加所有文件
+git add .
+
+# 提交
+git commit -m "Initial commit: Atlas of Shenzhen website"
+
+# 添加远程仓库（把下面的 YOUR_USERNAME 替换成你的 GitHub 用户名）
+git remote add origin https://github.com/YOUR_USERNAME/atlasofshenzhen.git
+
+# 推送到 GitHub
+git branch -M main
+git push -u origin main
